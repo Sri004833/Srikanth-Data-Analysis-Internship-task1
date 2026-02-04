@@ -66,9 +66,13 @@ These features enhance the dataset’s analytical value.
 
 ## 📁 Repository Structure
 ├── sales_data_raw.csv # Original dataset
+
 ├── task1_data_cleaning.py # Python data cleaning script
+
 ├── sales_data_cleaned.csv # Cleaned, analysis-ready dataset
+
 ├── data_dictionary.md # Description of all dataset fields
+
 ├── README.md # Project documentation
 
 
@@ -100,3 +104,4 @@ This task establishes a strong foundation for subsequent analytics tasks.
 
 
 ⭐ *This repository is part of my Data Analytics Internship portfolio at ApexPlanet Software Pvt. Ltd.*
+
